@@ -35,3 +35,7 @@ This check is similar to the previous one, but applies to the Microsoft Authenti
 Steps to resolve issues are the same. However, if you're external to Microsoft, you won't be able to resolve issues by yourself.
 Someone from Microsoft Identity team will help you to resolve the build failure.
 
+### Don't forget to update changelog for common library
+
+This check ensures that each PR owner updates changelog.txt file. 
+Each new feature and/or bug fix needs to be represented in the changelog.txt file. 
